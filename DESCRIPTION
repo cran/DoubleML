@@ -1,13 +1,17 @@
 Package: DoubleML
 Type: Package
 Title: Double Machine Learning in R
-Version: 1.0.2
+Version: 1.0.3
 Authors@R: c(
-    person("Philipp", "Bach", email = "philipp.bach@uni-hamburg.de", role=c("aut", "cre")),
-    person("Victor", "Chernozhukov", role="aut"),
+    person("Philipp", "Bach", email = "philipp.bach@fu-berlin.de", role=c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-7183-9239")),
+    person("Victor", "Chernozhukov", email = "vchern@mit.edu", role="aut",
+           comment = c(ORCID = "0000-0002-3250-6714")),
     person("Malte S.", "Kurz", email = "mkurz-software@gmx.de", role="aut"),
-    person("Martin", "Spindler", email="martin.spindler@gmx.de", role="aut"),
-    person("Klaassen", "Sven", email="sven.klaassen@uni-hamburg.de", role="aut"))
+    person("Martin", "Spindler", email="martin.spindler@uni-hamburg.de", role="aut",
+           comment = c(ORCID = "0000-0002-1294-7782")),
+    person("Sven", "Klaassen", email="s.klaassen@stat-econ.uni-kiel.de", role="aut",
+           comment = c(ORCID = "0009-0004-9080-0809")))
 Description: Implementation of the double/debiased machine learning framework of
     Chernozhukov et al. (2018) <doi:10.1111/ectj.12097> for partially linear
     regression models, partially linear instrumental variable regression models,
@@ -19,7 +23,7 @@ Description: Implementation of the double/debiased machine learning framework of
     the 'R6' package is very flexible. More information available in the
     publication in the Journal of Statistical Software: <doi:10.18637/jss.v108.i03>.
 License: MIT + file LICENSE
-URL: https://docs.doubleml.org/stable/index.html,
+URL: https://docs.doubleml.org/r/stable/,
         https://github.com/DoubleML/doubleml-for-r/
 BugReports: https://github.com/DoubleML/doubleml-for-r/issues
 Encoding: UTF-8
@@ -28,7 +32,6 @@ Imports: R6 (>= 2.4.1), data.table (>= 1.12.8), stats, checkmate, mlr3
         (>= 0.5.0), mlr3tuning (>= 0.3.0), mvtnorm, utils,
         clusterGeneration, readstata13, mlr3learners (>= 0.3.0),
         mlr3misc
-RoxygenNote: 7.3.2
 Suggests: knitr, rmarkdown, testthat, covr, patrick (>= 0.1.0), paradox
         (>= 0.4.0), dplyr, glmnet, lgr, ranger, sandwich, AER, rpart,
         bbotk, mlr3pipelines
@@ -36,13 +39,16 @@ VignetteBuilder: knitr
 Collate: 'double_ml.R' 'double_ml_data.R' 'double_ml_ssm.R'
         'double_ml_iivm.R' 'double_ml_irm.R' 'double_ml_pliv.R'
         'double_ml_plr.R' 'helper.R' 'datasets.R' 'zzz.R'
+Config/roxygen2/version: 8.0.0
 NeedsCompilation: no
-Packaged: 2025-04-10 19:18:37 UTC; runner
-Author: Philipp Bach [aut, cre],
-  Victor Chernozhukov [aut],
+Packaged: 2026-12-08 05:52:13 UTC; runner
+Author: Philipp Bach [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-7183-9239>),
+  Victor Chernozhukov [aut] (ORCID:
+    <https://orcid.org/0000-0002-3250-6714>),
   Malte S. Kurz [aut],
-  Martin Spindler [aut],
-  Klaassen Sven [aut]
-Maintainer: Philipp Bach <philipp.bach@uni-hamburg.de>
+  Martin Spindler [aut] (ORCID: <https://orcid.org/0000-0002-1294-7782>),
+  Sven Klaassen [aut] (ORCID: <https://orcid.org/0009-0004-9080-0809>)
+Maintainer: Philipp Bach <philipp.bach@fu-berlin.de>
 Repository: CRAN
-Date/Publication: 2025-04-11 10:20:07 UTC
+Date/Publication: 2026-12-08 08:30:33 UTC
